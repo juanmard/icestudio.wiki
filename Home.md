@@ -1,11 +1,11 @@
 # Welcome to the Icestudio Nightly wiki!
 
 <p align="center">
-  <a title="Icestudio Nightly" href="https://github.com/juanmard/icestudio"><img align="middle" height="150" src="https://raw.githubusercontent.com/juanmard/icestudio/moon/docs/_static/logo.png"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a title="Icestudio Work-In-Progress" href="https://github.com/FPGAwars/icestudio" ><img align="middle" height="50" src="https://camo.githubusercontent.com/2c77f2911f183aaa169004f4ff8339b3dd6c89cf0dd3c3e9be142019cee84064/68747470733a2f2f6769746875622e6769746875626173736574732e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f323736342e706e67"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a title="Icestudio Work-In-Progress" href="https://github.com/FPGAwars/icestudio"><img align="middle" height="160" src="https://raw.githubusercontent.com/FPGAwars/icestudio-wiki/main/Logos/icestudio-github.svg"></a>
+  <a title="Icestudio Nightly" href="https://github.com/juanmard/icestudio"><img align="middle" height="125" src="https://raw.githubusercontent.com/juanmard/icestudio/moon/docs/_static/logo.png"></a>
+  &nbsp;&nbsp;
+  <a title="Icestudio Work-In-Progress" href="https://github.com/FPGAwars/icestudio" ><img align="middle" height="35" src="https://camo.githubusercontent.com/2c77f2911f183aaa169004f4ff8339b3dd6c89cf0dd3c3e9be142019cee84064/68747470733a2f2f6769746875622e6769746875626173736574732e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f323736342e706e67"></a>
+  &nbsp;&nbsp;
+  <a title="Icestudio Work-In-Progress" href="https://github.com/FPGAwars/icestudio"><img align="middle" height="130" src="https://raw.githubusercontent.com/FPGAwars/icestudio-wiki/main/Logos/icestudio-github.svg"></a>
 </p>
 
 The following list summarises some of the bug fixes and enhancements to be applied in [FPGAwars/icestudio Work-In-Progress](https://github.com/FPGAwars/icestudio), in order to bring it on par with this variant:
