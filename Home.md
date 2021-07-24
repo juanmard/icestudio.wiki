@@ -43,7 +43,7 @@ The following list summarises some of the bug fixes and enhancements to be appli
 - [ ] Fix images in the README not linked anywhere
 - [ ] Center images in the README?
 - [ ] Add Code of Conduct ([FPGAwars/icestudio#515](https://github.com/FPGAwars/icestudio/pull/515), https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/hVAPEhnAU_4/m/D7-RcOxaAQAJ)
-- [x] Support area/resouce usage for devices other than ICE40
+- [x] Support area/resource usage for devices other than ICE40
 - [ ] Decouple designs from boards ([FPGAwars/icestudio#371](https://github.com/FPGAwars/icestudio/issues/371), https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/D3OPOav9yy0/m/SRvHJ1xTAwAJ)
 - [x] Add openFPGALoader to the packages installed with apio
 - [ ] Remove outdated apio packages and use some other actively maintained project
