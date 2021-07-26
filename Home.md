@@ -51,6 +51,8 @@ The following list summarises some of the bug fixes and enhancements to be appli
 - [ ] Fix [downloads.icestudio.io](https://downloads.icestudio.io/) to allow downloading assets without GitHub login (maybe use GitHub Releases?)
 - [ ] Support parameterized ports ([FPGAwars/icestudio#224](https://github.com/FPGAwars/icestudio/issues/224), [FPGAwars/icestudio#481](https://github.com/FPGAwars/icestudio/issues/481#issuecomment-879380797))
 
+See progress in [FPGAwars/icestudio: Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history).
+
 ![](https://user-images.githubusercontent.com/38422348/126871500-e8168541-70c6-405a-8a30-893dac4d776e.png)
 
 
