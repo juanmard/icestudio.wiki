@@ -37,7 +37,8 @@ The following list summarises some of the bug fixes and enhancements to be appli
 - [ ] Add offline documentation in Icestudio, using Sphinx or some other static site generator
 - [ ] Support multiple programmers per boards, instead of copying and pasting all the board files
 - [ ] Cleanup app/resources/boards and, preferredly, create a submodule to be reused by apio
-- [ ] Since node_modules is included in the bundle, bower is currently useless
+- [x] Since node_modules is included in the bundle, bower is currently useless
+- [ ] User a bundler for reducing the assets size along with startup time
 - [x] Remove 'tasks' ([FPGAwars/icestudio#370](https://github.com/FPGAwars/icestudio/issues/370))
 - [ ] Move content from `app` to the root, to avoid duplicated `package.json`
 - [ ] Fix images in the README not linked anywhere
