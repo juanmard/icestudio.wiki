@@ -51,6 +51,10 @@ The following list summarises some of the bug fixes and enhancements to be appli
 - [ ] ? Use CI for generating packages, so that the procedure is public
 - [ ] Fix [downloads.icestudio.io](https://downloads.icestudio.io/) to allow downloading assets without GitHub login (maybe use GitHub Releases?)
 - [ ] Support parameterized ports ([FPGAwars/icestudio#224](https://github.com/FPGAwars/icestudio/issues/224), [FPGAwars/icestudio#481](https://github.com/FPGAwars/icestudio/issues/481#issuecomment-879380797))
+- [ ] Fix image/SVG visualization (in the graphs and in the project information window)
+- [ ] Fix project information window to match the currently active submodule
+- [ ] Allow changing the theme without restarting icestudio
+- [ ] Reduce startup overhead
 
 See progress in [FPGAwars/icestudio: Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history).
 
