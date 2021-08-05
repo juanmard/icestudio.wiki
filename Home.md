@@ -55,6 +55,8 @@ The following list summarises some of the bug fixes and enhancements to be appli
 - [ ] Fix project information window to match the currently active submodule
 - [ ] Allow changing the theme without restarting icestudio
 - [ ] Reduce startup overhead
+- [ ] Fix PCF viewer for boards with ECP5 devices
+- [ ] Show block labels along with images
 
 See progress in [FPGAwars/icestudio: Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history).
 
