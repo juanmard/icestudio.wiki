@@ -23,7 +23,7 @@ The following list summarises some of the bug fixes and enhancements to be appli
 - [ ] Remove https://github.com/FPGAwars/icestudio/blob/develop/gruntfile.js#L509-L512 (unnecessary)
 - [ ] Tell which versions to build through an envvar
 - [ ] ? Update outdated dependencies of grunt
-- [ ] Update outdated dependencies of Icestudio (at least 15/25): https://david-dm.org/FPGAwars/icestudio/develop?path=app
+- [ ] Update outdated dependencies of Icestudio (at least 23/41): https://david-dm.org/FPGAwars/icestudio/develop?path=app
 - [ ] The list of supported boards was removed?
 - [ ] Tell HX4K and HX8K boards apart
 - [ ] Update [alertifyjs.com](https://alertifyjs.com/) and use it for floating and resizable windows (for instance, in the collection or plugin windows)
