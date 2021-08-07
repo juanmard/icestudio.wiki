@@ -37,10 +37,6 @@ The following list summarises some of the bug fixes and enhancements to be appli
 - [ ] Add offline documentation in Icestudio, using Sphinx or some other static site generator
 - [ ] Support multiple programmers per boards, instead of copying and pasting all the board files
 - [ ] Cleanup app/resources/boards and, preferredly, create a submodule to be reused by apio
-- [x] Since node_modules is included in the bundle, bower is currently useless
-- [ ] User a bundler for reducing the assets size along with startup time
-- [x] Remove 'tasks' ([FPGAwars/icestudio#370](https://github.com/FPGAwars/icestudio/issues/370))
-- [ ] Move content from `app` to the root, to avoid duplicated `package.json`
 - [ ] Fix images in the README not linked anywhere
 - [ ] Center images in the README?
 - [ ] Add Code of Conduct ([FPGAwars/icestudio#515](https://github.com/FPGAwars/icestudio/pull/515), https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/hVAPEhnAU_4/m/D7-RcOxaAQAJ)
@@ -54,9 +50,14 @@ The following list summarises some of the bug fixes and enhancements to be appli
 - [ ] Fix image/SVG visualization (in the graphs and in the project information window)
 - [ ] Fix project information window to match the currently active submodule
 - [ ] Allow changing the theme without restarting icestudio
+- [x] Since node_modules is included in the bundle, bower is currently useless
+- [ ] User a bundler for reducing the assets size along with startup time
+- [x] Remove 'tasks' ([FPGAwars/icestudio#370](https://github.com/FPGAwars/icestudio/issues/370))
+- [ ] Move content from `app` to the root, to avoid duplicated `package.json`
 - [ ] Reduce startup overhead
-- [ ] Fix PCF viewer for boards with ECP5 devices
 - [ ] Show block labels along with images
+- [ ] Fix PCF viewer for boards with ECP5 devices
+- [ ] Use interactive Pinio diagrams, instead of static SVGs or PNGs (see [hackaday.com/2021/08/03/tool-generates-interactive-pcb-diagrams-from-kicad](https://hackaday.com/2021/08/03/tool-generates-interactive-pcb-diagrams-from-kicad/))
 
 See progress in [FPGAwars/icestudio: Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history).
 
