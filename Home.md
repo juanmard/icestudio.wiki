@@ -49,7 +49,7 @@ The following list summarises some of the bug fixes and enhancements to be appli
 - [ ] Support parameterized ports ([FPGAwars/icestudio#224](https://github.com/FPGAwars/icestudio/issues/224), [FPGAwars/icestudio#481](https://github.com/FPGAwars/icestudio/issues/481#issuecomment-879380797))
 - [ ] Fix image/SVG visualization (in the graphs and in the project information window)
 - [ ] Fix project information window to match the currently active submodule
-- [ ] Allow changing the theme without restarting icestudio
+- [x] Allow changing the theme without restarting icestudio
 - [x] Since node_modules is included in the bundle, bower is currently useless
 - [ ] User a bundler for reducing the assets size along with startup time
 - [x] Remove 'tasks' ([FPGAwars/icestudio#370](https://github.com/FPGAwars/icestudio/issues/370))
